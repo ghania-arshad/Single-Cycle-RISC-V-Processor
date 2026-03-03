@@ -1,0 +1,16 @@
+[0m[[0m[31merror[0m] [0m[0m/home/talha/ghania-rv/src/test/scala/All1Test.scala:3:22: object freespec is not a member of package org.scalatest[0m
+[0m[[0m[31merror[0m] [0m[0mimport org.scalatest.freespec.AnyFreeSpec[0m
+[0m[[0m[31merror[0m] [0m[0m                     ^[0m
+[0m[[0m[31merror[0m] [0m[0m/home/talha/ghania-rv/src/test/scala/All1Test.scala:4:19: object simulator is not a member of package chiseltest[0m
+[0m[[0m[31merror[0m] [0m[0mimport chiseltest.simulator.VerilatorBackendAnnotation[0m
+[0m[[0m[31merror[0m] [0m[0m                  ^[0m
+[0m[[0m[31merror[0m] [0m[0m/home/talha/ghania-rv/src/test/scala/All1Test.scala:5:19: object simulator is not a member of package chiseltest[0m
+[0m[[0m[31merror[0m] [0m[0mimport chiseltest.simulator.WriteVcdAnnotation  [0m
+[0m[[0m[31merror[0m] [0m[0m                  ^[0m
+[0m[[0m[31merror[0m] [0m[0m/home/talha/ghania-rv/src/test/scala/All1Test.scala:7:23: not found: type AnyFreeSpec[0m
+[0m[[0m[31merror[0m] [0m[0mclass AllTest extends AnyFreeSpec with ChiselScalatestTester {[0m
+[0m[[0m[31merror[0m] [0m[0m                      ^[0m
+[0m[[0m[31merror[0m] [0m[0m/home/talha/ghania-rv/src/test/scala/All1Test.scala:8:16: value in is not a member of String[0m
+[0m[[0m[31merror[0m] [0m[0m  "TOP MODULE" in {[0m
+[0m[[0m[31merror[0m] [0m[0m               ^[0m
+[0m[[0m[31merror[0m] [0m[0m5 errors found[0m
